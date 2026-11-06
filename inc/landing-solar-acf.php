@@ -743,7 +743,8 @@ function electro_child_landing_acf_init() {
 			'post_id'         => 'option',
 			'capability'      => 'edit_posts',
 			'redirect'        => false,
-			'icon_url'        => 'dashicons-sun',
+			// dashicons-sun was removed in WordPress 7.1, which left this menu without an icon.
+			'icon_url'        => 'dashicons-lightbulb',
 			'position'        => 58,
 			'update_button'   => __( 'Lưu nội dung', 'electro-child' ),
 			'updated_message' => __( 'Đã lưu nội dung landing.', 'electro-child' ),

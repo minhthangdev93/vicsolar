@@ -49,11 +49,17 @@ $config_html   = (string) ( $card['config_html'] ?? '' );
 $output_html   = (string) ( $card['output_html'] ?? '' );
 $btn_label     = (string) ( $card['btn_label'] ?? '' );
 $btn_url       = electro_child_landing_esc_href( (string) ( $card['btn_url'] ?? '#' ) );
+$card_url      = electro_child_landing_esc_href( (string) ( $card['card_url'] ?? '#' ) );
 $col_id        = 'col-price-' . $index;
+$card_label    = trim( wp_strip_all_tags( $power ) );
+if ( '' === $card_label ) {
+	$card_label = __( 'Xem chi tiết bảng giá', 'electro-child' );
+}
 ?>
 <div id="<?php echo esc_attr( $col_id ); ?>" class="col medium-3 small-6 large-3">
 	<div class="col-inner">
 		<div class="icon-box featured-box icon-box-center text-center vs-price-unit">
+			<a class="vs-price-card-link" href="<?php echo esc_url( $card_url ); ?>" aria-label="<?php echo esc_attr( $card_label ); ?>"></a>
 			<div class="icon-box-img vs-price-product-img">
 				<div class="icon">
 					<div class="icon-inner">

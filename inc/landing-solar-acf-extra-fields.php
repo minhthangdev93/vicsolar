@@ -19,6 +19,15 @@ function electro_child_landing_acf_price_card_subfields( $prefix ) {
 
 	return array(
 		array(
+			'key'           => 'field_' . $prefix . '_card_url',
+			'label'         => 'Link khi click vào thẻ',
+			'name'          => $field_name( 'card_url' ),
+			'type'          => 'text',
+			'default_value' => '#',
+			'placeholder'   => '#',
+			'instructions'  => 'Bấm vào ảnh, tiêu đề hoặc giá của thẻ sẽ mở link này. Mặc định #. Nút "Xem chi tiết" vẫn dùng ô Nút — link.',
+		),
+		array(
 			'key'           => 'field_' . $prefix . '_card_image',
 			'label'         => 'Ảnh sản phẩm',
 			'name'          => $field_name( 'card_image' ),

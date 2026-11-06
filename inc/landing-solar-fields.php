@@ -16,6 +16,21 @@ function electro_child_landing_pricing_defaults() {
 	static $data = null;
 	if ( null === $data ) {
 		$data = require get_stylesheet_directory() . '/inc/landing-solar-pricing-defaults.php';
+		if ( is_array( $data ) ) {
+			foreach ( $data as $prefix => $section ) {
+				if ( empty( $section['cards'] ) || ! is_array( $section['cards'] ) ) {
+					continue;
+				}
+				foreach ( $section['cards'] as $index => $card ) {
+					if ( ! is_array( $card ) ) {
+						continue;
+					}
+					if ( ! isset( $card['card_url'] ) || '' === trim( (string) $card['card_url'] ) ) {
+						$data[ $prefix ]['cards'][ $index ]['card_url'] = '#';
+					}
+				}
+			}
+		}
 	}
 	return $data;
 }
@@ -84,6 +99,7 @@ function electro_child_landing_price_card_keys() {
 		'output_html',
 		'btn_label',
 		'btn_url',
+		'card_url',
 	);
 }
 
@@ -107,8 +123,14 @@ function electro_child_landing_price_card_acf_name( $prefix, $key ) {
 function electro_child_landing_price_card_field_keys( $prefix ) {
 	$map = array();
 	foreach ( electro_child_landing_price_card_keys() as $key ) {
-		// Image subfield key is field_{prefix}_card_image (no duplicated "card").
-		$suffix      = 'card_image' === $key ? 'image' : $key;
+		// Image and card URL keys are field_{prefix}_card_image / _card_url (no duplicated "card").
+		if ( 'card_image' === $key ) {
+			$suffix = 'image';
+		} elseif ( 'card_url' === $key ) {
+			$suffix = 'url';
+		} else {
+			$suffix = $key;
+		}
 		$map[ $key ] = 'field_' . $prefix . '_card_' . $suffix;
 	}
 	return $map;

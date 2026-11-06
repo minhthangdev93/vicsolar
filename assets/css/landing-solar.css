@@ -1424,6 +1424,7 @@ body.page-template-template-landing-solar #primary.content-area {
 }
 
 :where(#section_1969850638, #section_1537602591, #section_1462343327, #section_245268808, #section_630925722) .vs-price-unit {
+	position: relative;
 	flex: 1 1 auto;
 	display: grid !important;
 	grid-template-rows: auto minmax(0, 1fr);
@@ -1431,6 +1432,24 @@ body.page-template-template-landing-solar #primary.content-area {
 	width: 100%;
 	min-height: 100%;
 	align-content: start;
+	cursor: pointer;
+}
+
+:where(#section_1969850638, #section_1537602591, #section_1462343327, #section_245268808, #section_630925722) .vs-price-card-link {
+	position: absolute;
+	inset: 0;
+	z-index: 2;
+	font-size: 0;
+	color: transparent;
+	background: transparent;
+	text-decoration: none;
+}
+
+:where(#section_1969850638, #section_1537602591, #section_1462343327, #section_245268808, #section_630925722) .vs-price-card-inner details,
+:where(#section_1969850638, #section_1537602591, #section_1462343327, #section_245268808, #section_630925722) .vs-price-card-cta,
+:where(#section_1969850638, #section_1537602591, #section_1462343327, #section_245268808, #section_630925722) .vs-price-card-cta-wrap {
+	position: relative;
+	z-index: 3;
 }
 
 :where(#section_1969850638, #section_1537602591, #section_1462343327, #section_245268808, #section_630925722) .vs-price-product-img {
