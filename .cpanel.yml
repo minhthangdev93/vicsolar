@@ -6,6 +6,8 @@ deployment:
     - /bin/cp -R assets $DEPLOYPATH
     - /bin/cp -R inc $DEPLOYPATH
     - /bin/cp -R template-parts $DEPLOYPATH
+    - /bin/cp -R templates $DEPLOYPATH
+    - /bin/cp -R woocommerce $DEPLOYPATH
     - /bin/cp -R acf-json $DEPLOYPATH
     - /bin/cp -R js $DEPLOYPATH
     - /bin/cp functions.php $DEPLOYPATH
