@@ -16,6 +16,7 @@ require_once get_stylesheet_directory() . '/inc/landing-solar.php';
 require_once get_stylesheet_directory() . '/inc/landing-solar-performance.php';
 require_once get_stylesheet_directory() . '/inc/landing-solar-acf.php';
 require_once get_stylesheet_directory() . '/inc/woocommerce-comment-spam.php';
+require_once get_stylesheet_directory() . '/inc/woocommerce-price-vat.php';
 
 /**
  * Footer payment icons: skip invalid/missing attachment IDs (avoids PHP warnings).

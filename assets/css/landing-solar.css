@@ -1553,14 +1553,14 @@ body.page-template-template-landing-solar #primary.content-area {
 
 :where(#section_1969850638, #section_1537602591, #section_1462343327, #section_245268808, #section_630925722) .vs-price-card-header {
 	flex: 0 0 auto;
-	min-height: 84px;
+	min-height: 100px;
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
 	text-align: center;
 }
 
-:where(#section_1969850638, #section_1537602591, #section_1462343327, #section_245268808, #section_630925722) .vs-price-card-header > div {
+:where(#section_1969850638, #section_1537602591, #section_1462343327, #section_245268808, #section_630925722) .vs-price-card-header > div:not(.vs-price-card-vat) {
 	font-size: 17px !important;
 	font-weight: 950 !important;
 	color: #111827 !important;
@@ -1570,6 +1570,15 @@ body.page-template-template-landing-solar #primary.content-area {
 :where(#section_1969850638, #section_1537602591, #section_1462343327, #section_245268808, #section_630925722) .vs-price-card-header span[style*="color: #ed1c24"] {
 	font-size: 14px !important;
 	font-weight: 800 !important;
+}
+
+:where(#section_1969850638, #section_1537602591, #section_1462343327, #section_245268808, #section_630925722) .vs-price-card-header > .vs-price-card-vat {
+	margin: 4px 0 0 !important;
+	font-size: 12px !important;
+	font-weight: 700 !important;
+	line-height: 1.3 !important;
+	color: #666 !important;
+	text-align: center;
 }
 
 :where(#section_1969850638, #section_1537602591, #section_1462343327, #section_245268808, #section_630925722) .vs-price-card-tag {

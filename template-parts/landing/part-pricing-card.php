@@ -82,6 +82,7 @@ if ( '' === $card_label ) {
 									<?php if ( $brand_line ) : ?>
 										<div style="font-weight: 950; font-size: 17px; color: #111827; line-height: 1.15; margin: 2px 0 0; text-align: center;"><?php echo electro_child_landing_kses_content( $brand_line ); ?></div>
 									<?php endif; ?>
+									<div class="vs-price-card-vat"><?php echo esc_html__( 'Đã bao gồm VAT', 'electro-child' ); ?></div>
 								</div>
 								<div class="vs-price-card-tag" style="margin: 8px 0 0; display: flex; justify-content: center;">
 									<span style="<?php echo esc_attr( $tag_style ); ?>">

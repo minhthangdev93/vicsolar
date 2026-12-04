@@ -124,3 +124,38 @@
     min-width: 0;
   }
 }
+
+/* Single product — VAT note after price */
+.single-product .summary .price .electro-child-price-vat {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #666;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+/* Single product — origin under title */
+.single-product .summary .electro-child-product-origin {
+  margin: 6px 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #333;
+}
+
+/* Product specs tab — origin line */
+.woocommerce-Tabs-panel--specification .electro-child-spec-origin {
+  margin: 12px 0 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #333;
+}
+
+/* Checkout — links inside terms checkbox label */
+.woocommerce-checkout .woocommerce-terms-and-conditions-checkbox-text a {
+  color: #0066c0;
+  text-decoration: underline;
+}
