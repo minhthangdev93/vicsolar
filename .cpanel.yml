@@ -14,4 +14,5 @@ deployment:
     - /bin/cp style.css $DEPLOYPATH
     - /bin/cp custom-color.css $DEPLOYPATH
     - /bin/cp template-landing-solar.php $DEPLOYPATH
+    - /bin/cp template-landing-installment.php $DEPLOYPATH
     - /bin/cp screenshot.png $DEPLOYPATH
